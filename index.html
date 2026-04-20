@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TOC Automata Simulator</title>
+  <script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    #container { display: flex; gap: 20px; }
+    .box { width: 50%; height: 400px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+
+<h2>Regex → NFA → DFA Simulator</h2>
+
+<input id="regex" placeholder="Enter regex (e.g. a|b*)" />
+<button onclick="generate()">Generate Automata</button>
+
+<br><br>
+
+<input id="inputStr" placeholder="Enter string" />
+<button onclick="testString()">Test String</button>
+
+<br><br>
+<button onclick="loadExample()">Load Example</button>
+
+<p id="result"></p>
+
+<div id="container">
+  <div id="nfa" class="box"></div>
+  <div id="dfa" class="box"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
